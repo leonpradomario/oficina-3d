@@ -1,0 +1,14 @@
+{
+  "nombre": "Oficina de Alex",
+  "hoy": "recursos/HOY.md",
+  "lugares": [
+    { "edificio": "casa", "nombre": "Casa" },
+    { "edificio": "taller", "nombre": "Taller", "descripcion": "El taller de bicicletas.", "palabras": ["taller", "bicicleta", "repuesto", "freno"], "ayudantes": ["Repuestos", "Agenda", "Frenos"] },
+    { "edificio": "contenido", "nombre": "Contenido", "ayudantes": ["Guiones", "Números"] },
+    { "edificio": "proyectos", "nombre": "Proyectos", "ayudantes": ["Prototipos", "App"] },
+    { "edificio": "clientes", "nombre": "Clientes", "ayudantes": ["Propuestas"] },
+    { "edificio": "estudio", "nombre": "Estudio", "ayudantes": ["Inglés"] },
+    { "edificio": "deporte", "nombre": "Deporte" },
+    { "edificio": "servidor", "nombre": "Servidor" }
+  ]
+}

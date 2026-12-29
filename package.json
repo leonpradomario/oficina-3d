@@ -1,0 +1,12 @@
+{
+  "name": "oficina-3d",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "ejemplo": "node .claude/skills/crear-oficina/app/server/serve.mjs --ejemplo",
+    "crear": "node .claude/skills/crear-oficina/crear.mjs",
+    "test": "node --test pruebas/*.test.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.estado.json
+.env*
+.vscode/
+.idea/
+
+# Una oficina creada aquí tiene información personal: no se sube por accidente.
+/oficina/

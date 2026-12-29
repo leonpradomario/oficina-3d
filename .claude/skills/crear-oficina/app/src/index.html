@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficina</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Mapa 3D con tus lugares, tus pendientes y tus agentes"></canvas>
+
+<header>
+  <h1 id="office"></h1>
+  <p id="summary"></p>
+  <button id="define" type="button" hidden>Definir el día con Claude</button>
+  <p class="meta">Arrastra para moverte, rueda para acercar</p>
+  <p class="meta"><span id="fresh"></span> <button id="reload" type="button">Volver a leer</button></p>
+</header>
+
+<div id="labels"></div>
+
+<aside id="panel" hidden>
+  <nav aria-label="Lugares"><div id="places"></div><button id="close" type="button">Ver el mapa</button></nav>
+  <h2 id="p-name"></h2>
+  <p id="p-lead"></p>
+  <div id="p-today"></div>
+  <div id="p-board" class="cols"></div>
+  <p id="p-team"></p>
+</aside>
+
+<form id="order">
+  <label for="text">¿Qué quieres avanzar?</label>
+  <div class="row">
+    <input id="text" autocomplete="off" maxlength="140" placeholder="Ej.: el guion del video">
+    <button type="submit">Abrir en Claude</button>
+  </div>
+</form>
+
+<p id="live" role="status"></p>
+<script id="config" type="application/json">/*CONFIG*/</script>
+<script>/*JS*/</script>
+</body>
+</html>
