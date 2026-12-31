@@ -10,13 +10,17 @@ Es una skill para [Claude Code](https://claude.com/claude-code): le cuentas cóm
 
 Necesitas [Node.js](https://nodejs.org/) 22 o más nuevo. No hay nada más que instalar.
 
+**Si no usas git:** en esta página, botón verde **Code → Download ZIP**. Descomprímelo, abre la terminal en esa carpeta y corre `npm run ejemplo`.
+
+**Con git:**
+
 ```bash
 git clone https://github.com/leonpradomario/oficina-3d.git
 cd oficina-3d
 npm run ejemplo
 ```
 
-Abre `http://localhost:4180`. Todo lo que ves ahí es inventado. Para verla de noche: `http://localhost:4180/?hora=19:30`.
+Abre el enlace que sale en la terminal (casi siempre `http://localhost:4180`). Todo lo que ves ahí es inventado. Para verla de noche: `http://localhost:4180/?hora=19:30`.
 
 ## Crea la tuya
 
@@ -60,7 +64,7 @@ Si ya tienes tu información en otro lado, se lo dices en `oficina.json`:
 
 | Fuente | Cómo se escribe | Funciona en |
 |---|---|---|
-| Un archivo o una carpeta con `.md` | `"~/Documentos/uni"` | Mac, y debería en Windows y Linux |
+| Un archivo o una carpeta con `.md` | `"~/Documentos/uni"` | Mac y Linux; en Windows debería |
 | Una nota del iPhone | `"nota:Exámenes"` | Solo Mac, con las notas en iCloud |
 
 Entiende tareas, fechas, metas, pasos, tablas y series de números. [Todo el formato, con ejemplos](.claude/skills/crear-oficina/referencias/formato.md).
@@ -81,7 +85,7 @@ Entiende tareas, fechas, metas, pasos, tablas y series de números. [Todo el for
 
 ## Lo que falta
 
-La probé solo en una Mac. En Windows y Linux el mapa y los `.md` deberían funcionar igual, pero abrir tareas en Claude está sin probar. Si la usas ahí, cuéntame cómo te fue.
+La probé en Mac. En Linux probé crearla, abrirla y leer los `.md`, pero no abrir tareas en Claude. En Windows no la he probado. Si la usas ahí, cuéntame cómo te fue.
 
 ## Licencia
 
